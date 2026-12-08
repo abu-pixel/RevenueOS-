@@ -1,0 +1,6 @@
+{
+  "name": "RevenueOS — Turnkey Agency & Commerce Operating System",
+  "description": "Sellable digital product suite combining n8n, Make.com, and Zapier workflow blueprints, AI agent architectures, CRM lead scoring, Shopify/WooCommerce review engines, and EPUB training modules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
